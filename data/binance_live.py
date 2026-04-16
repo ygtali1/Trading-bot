@@ -1,4 +1,7 @@
+
+
 import ccxt
+
 import pandas as pd
 import threading
 import time
